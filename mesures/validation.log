@@ -1,0 +1,20 @@
+6138 cases réservées, 497 transparentes
+5641 cases modifiées, toutes inutilisées sur les 150 parcours témoins
+546 variantes, 1257984 indices comparés avant réduction verticale, 0 écart
+Programme identique hors des 7 plages prévues
+Z80 14438 octets ajoutés. Course 68000 et tuiles identiques à la 1.01
+1 OK ticks 9625 writes 17998 start 16851 cycles avg 1659.2 peak 10653
+2 OK ticks 9433 writes 13947 start 16856 cycles avg 1399.7 peak 10653
+0-0-12-0 8 tours, pic 90 8214 images de course identiques
+0-0-12-1 8 tours, pic 80 11533 images de course identiques
+1-0-12-0 16 tours, pic 90 16521 images de course identiques
+1-0-12-1 16 tours, pic 83 23285 images de course identiques
+2-0-12-0 32 tours, pic 91 31443 images de course identiques
+2-0-12-1 32 tours, pic 81 45401 images de course identiques
+Total Sarthe 136397 images identiques aux versions 1.0 et 1.01
+36 manches et tableaux des scores identiques
+parade 2440 images, 32 phases, texte et voiture stables, 45545559 pixels du décor concordants
+serie2 2440 images, 32 phases, texte et voiture stables, 45545559 pixels du décor concordants
+Maximum théorique de sprites sur une ligne de la scène 75
+50 départs, 181 images de chaussée identiques pour chacun
+OK 21c72d86ebfff26d4a1ed84261d342a0a789e05685e2d7adba1997544782471c
