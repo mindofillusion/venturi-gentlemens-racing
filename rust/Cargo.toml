@@ -1,0 +1,19 @@
+[package]
+name = "venturi"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+members = ["crates/arcade68", "crates/race68", "crates/video68", "crates/action68"]
+resolver = "2"
+
+[dependencies]
+arcade68 = { path = "crates/arcade68" }
+race68 = { path = "crates/race68" }
+video68 = { path = "crates/video68" }
+action68 = { path = "crates/action68" }
+
+[profile.release]
+panic = "abort"
+codegen-units = 1

@@ -1,0 +1,7 @@
+[package]
+name="race68"
+version="0.1.0"
+edition="2021"
+
+[dependencies]
+arcade68={path="../arcade68"}

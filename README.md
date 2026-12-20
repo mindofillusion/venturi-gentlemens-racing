@@ -6,7 +6,9 @@ Jeu de course indépendant en vue arrière pour un ou deux joueurs. Douze tracé
 
 ![Fin de carrière avec la 600 SLM, les tribunes et les confettis](docs/Apercu.gif)
 
-Ce dépôt publie **les sources de la mise à jour 0.95 → 1.02**, les deux compositions de fin, les projets de circuits et les outils d’édition. Le moteur antérieur est fourni par une image locale de la version 0.95. Le dépôt seul ne produit donc pas un jeu jouable. Aucune ROM, aucun BIOS et aucun échantillon de batterie ne sont distribués ici.
+Le dossier [**Rust**](rust) contient les modules de course et de rendu de la branche expérimentale IR68. Les tests et les cinq exemples fonctionnent sur ordinateur sans cartouche. Depuis la racine, lancer `cargo test --workspace --locked --offline --manifest-path rust/Cargo.toml`.
+
+Le dépôt publie également **les sources de la mise à jour 0.95 → 1.02**, les deux compositions de fin, les projets de circuits et les outils d’édition. Le moteur antérieur est fourni par une image locale de la version 0.95. Le dépôt seul ne produit donc pas un jeu jouable. Aucune ROM, aucun BIOS et aucun échantillon de batterie ne sont distribués ici.
 
 ## Découvrir le projet sans cartouche
 
