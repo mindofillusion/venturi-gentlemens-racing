@@ -8,11 +8,12 @@ Jeu de course indépendant en vue arrière pour un ou deux joueurs. Douze tracé
 
 Le dossier [**Rust**](rust) contient les modules de course et de rendu de la branche expérimentale IR68. Les tests et les cinq exemples fonctionnent sur ordinateur sans cartouche. Depuis la racine, lancer `cargo test --workspace --locked --offline --manifest-path rust/Cargo.toml`.
 
-Le dépôt publie également **les sources de la mise à jour 0.95 → 1.02**, les deux compositions de fin, les projets de circuits et les outils d’édition. Le moteur antérieur est fourni par une image locale de la version 0.95. Le dépôt seul ne produit donc pas un jeu jouable. Aucune ROM, aucun BIOS et aucun échantillon de batterie ne sont distribués ici.
+Le dépôt publie également **les sources de la mise à jour 0.95 → 1.02**, les deux compositions de fin et les projets de circuits. Les [deux éditeurs](docs/Atelier.md) disposent chacun de leur propre dépôt et de leur propre exécutable Windows. Le moteur antérieur est fourni par une image locale de la version 0.95. Le dépôt seul ne produit donc pas un jeu jouable. Aucune ROM, aucun BIOS et aucun échantillon de batterie ne sont distribués ici.
 
 ## Découvrir le projet sans cartouche
 
-- [Télécharger Venturi Circuit Editor](https://github.com/mindofillusion/venturi-circuit-editor/releases/latest) pour modifier les circuits sous Windows ou [consulter ses sources AutoIt](https://github.com/mindofillusion/venturi-circuit-editor).
+- [Venturi Circuit Editor](https://github.com/mindofillusion/venturi-circuit-editor) modifie les tracés, le relief et les décors. [Télécharger pour Windows](https://github.com/mindofillusion/venturi-circuit-editor/releases/latest).
+- [Venturi Texture Editor](https://github.com/mindofillusion/venturi-texture-editor) permet de retoucher les tuiles VTX et de tester un exemple sans ROM. [Télécharger pour Windows](https://github.com/mindofillusion/venturi-texture-editor/releases/latest).
 - [Ouvrir les 13 tracés](Traces) et [comparer leurs courbures et leurs pentes](Traces/Geometrie.csv).
 - Lire les [partitions](musique/partitions.py) de *Tour d’honneur* et *L’Aube sur la Sarthe*, le [séquenceur Z80](finales.asm) et la [routine d’animation 68000](finale.s).
 - Consulter les [résultats des essais](mesures/validation.log) et le [guide des éditeurs](docs/Atelier.md).
@@ -57,4 +58,4 @@ Les essais utilisent Geolith et NullBIOS. Le dépôt n’inclut pas les outils t
 
 ## Licence
 
-Le code du jeu, les éditeurs, les scripts et la documentation propres à Venturi Gentlemen’s Racing sont distribués sous [licence MIT](LICENSE). Les ressources de tiers et les marques restent soumises à leurs conditions respectives.
+Le code du jeu, les scripts et la documentation propres à Venturi Gentlemen’s Racing sont distribués sous [licence MIT](LICENSE). Les ressources de tiers et les marques restent soumises à leurs conditions respectives.
