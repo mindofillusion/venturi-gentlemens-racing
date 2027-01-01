@@ -12,6 +12,7 @@ Le dépôt publie également **les sources de la mise à jour 0.95 → 1.02**, l
 
 ## Découvrir le projet sans cartouche
 
+- [Télécharger Venturi Circuit Editor](https://github.com/mindofillusion/venturi-circuit-editor/releases/latest) pour modifier les circuits sous Windows ou [consulter ses sources AutoIt](https://github.com/mindofillusion/venturi-circuit-editor).
 - [Ouvrir les 13 tracés](Traces) et [comparer leurs courbures et leurs pentes](Traces/Geometrie.csv).
 - Lire les [partitions](musique/partitions.py) de *Tour d’honneur* et *L’Aube sur la Sarthe*, le [séquenceur Z80](finales.asm) et la [routine d’animation 68000](finale.s).
 - Consulter les [résultats des essais](mesures/validation.log) et le [guide des éditeurs](docs/Atelier.md).
