@@ -53,3 +53,7 @@ Sur Geolith, les 136 397 images de six courses en Sarthe et les 50 séquences de
 Projet indépendant issu de l’[étude de portage de Lotus Esprit Turbo Challenge](https://github.com/mindofillusion/lotus-esprit-neogeo), jeu de Magnetic Fields publié par Gremlin Graphics. Crédit au travail de Shaun Southern pour la programmation et d’Andrew Morris pour les graphismes du jeu d’origine. Les noms et marques appartiennent à leurs titulaires respectifs. Ce projet n’est affilié ni à Venturi ni à SNK.
 
 Les essais utilisent Geolith et NullBIOS. Le dépôt n’inclut pas les outils tiers, les supports de jeu originaux, la chaîne de construction antérieure à la 0.95 ni les archives de travail privées. Aucune licence de redistribution des ressources tierces n’est accordée ici.
+
+## Licence
+
+Le code du jeu, les éditeurs, les scripts et la documentation propres à Venturi Gentlemen’s Racing sont distribués sous [licence MIT](LICENSE). Les ressources de tiers et les marques restent soumises à leurs conditions respectives.
