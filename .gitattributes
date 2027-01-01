@@ -3,3 +3,10 @@
 *.bin binary
 *.gif binary
 *.png binary
+
+# Seul le code propre à venturi-circuit-editor est exclu des statistiques.
+src/editeur-traces.au3 linguist-detectable=false
+src/fond.au3 linguist-detectable=false
+src/placement-ui.au3 linguist-detectable=false
+src/plan.au3 linguist-detectable=false
+src/pose-carte.au3 linguist-detectable=false
