@@ -20,3 +20,16 @@ Pour travailler avec les textures du jeu, partez d’une copie locale intacte de
 ## Construire le jeu
 
 La [construction de la mise à jour 1.02](../README.md#construire-la-mise-à-jour-102) est indépendante des éditeurs. Elle utilise [le codec des tuiles](../atelier/codec.py) et [la liste des cases réservées](../atelier/reserve.bin) pour protéger les emplacements graphiques destinés aux retouches.
+
+## Validation de la séparation
+
+La reconstruction effectuée depuis [les sources du jeu après séparation](https://github.com/mindofillusion/venturi-gentlemens-racing/tree/3a4b591721cec967b87ba67fa3b8d39e409fd630) a produit une image 1.02 identique à la référence à partir de la base MVS 0.95. Les deux éditeurs sont restés hors du répertoire de construction.
+
+| Contrôle | Résultat |
+| --- | --- |
+| Modules Rust de course et de rendu | 58 tests réussis |
+| Tracés de la construction | 13 circuits, 1 586 segments vérifiés |
+| Graphismes indexés et flux YM2610 | Fichiers et commandes identiques aux références |
+| [Empreinte SHA-256 de la ROM 1.02](../film.sha) | `21c72d86ebfff26d4a1ed84261d342a0a789e05685e2d7adba1997544782471c` |
+
+Les [tests de Venturi Texture Editor 0.1.0](https://github.com/mindofillusion/venturi-texture-editor/tree/v0.1.0/atelier) ont vérifié séparément les 188 variantes VTX. La réintégration des projets enregistrés sans retouche a conservé la même empreinte. Les modifications de test des 94 motifs ont utilisé des cases distinctes.
